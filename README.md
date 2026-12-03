@@ -1,10 +1,9 @@
 # KOL Pulse Discovery plugin for Grok
 
-Follow practice-changing social media discussions and treatment controversies from recent oncology and hematology
-meetings (ESMO, WCLC, ASCO GU, EHA, IMS, and others). Name a clinical trial and a meeting, or start from a tumor type
-to pick one recent meeting. This plugin connects Grok to [KOL Pulse](https://kolpulse.com) so you can see what verified
-global KOLs posted — verbatim quotes, inline tweet links, Open Payments context, and links to KOL Pulse trial pages.
-One conference at a time. Not medical advice.
+See what verified global KOLs posted about a named clinical trial at one oncology or hematology meeting (ESMO, WCLC,
+ASCO GU, ASH, SABCS, IMS and others). This plugin connects Grok to [KOL Pulse](https://kolpulse.com): verbatim quotes,
+inline tweet links, Open Payments context, and links to KOL Pulse trial pages. Check what's new at a meeting, or start
+from a tumor type to pick one. One conference at a time. Not medical advice.
 
 ## What's included
 
