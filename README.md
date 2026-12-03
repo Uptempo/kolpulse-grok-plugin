@@ -13,7 +13,7 @@ One conference at a time. Not medical advice.
 | `suggest_conferences` | Lists conference corpus tags, optionally for a disease (lung, myeloma, GU…). |
 | `set_corpus` | Validates one conference tag. Stores nothing between calls. |
 | Named-trial lookup | For one named trial at one meeting: verbatim quotes, inline tweet links, Open Payments states, and coverage. |
-| `digest_delta` | **Temporarily unavailable.** Returns `status: "unavailable"` and reads nothing. Not a meeting-wide roundup. |
+| `digest_delta` | What's new at one meeting in a window of up to 7 days: trials ranked by new posts from verified global KOLs, each with posts quoted whole, tweet links, Open Payments states and coverage. Paginated. |
 
 The plugin also adds a skill, `kolpulse-discovery`, that tells Grok how to answer. The skill treats practice-changing
 and treatment-controversy questions as first-class: it routes them, locks one meeting, and looks up only a named or
@@ -76,10 +76,11 @@ plugin calls no other network endpoint and needs no other credential.
 - "What were the practice-changing social media discussions from ESMO26?"
 - "What treatment controversies came out of WCLC26?"
 - "What recent meetings cover lung cancer?"
+- "What's new at SABCS 2026 since yesterday?"
 
-The meeting-wide prompts (ESMO26 and WCLC26) and the tumor-type prompt (lung) currently route to suggesting or locking
-one meeting, then asking "Which named trial should I look up?" There is no meeting-wide or tumor-wide roundup while
-`digest_delta` is unavailable.
+The meeting-wide prompts (ESMO26 and WCLC26) lock one meeting and can show which named trials drew the most new posts
+in a window of up to 7 days, then ask "Which named trial should I look up?" The ranking counts posts; it does not
+decide what is practice-changing.
 
 ## Data and limits
 
@@ -90,6 +91,7 @@ one meeting, then asking "Which named trial should I look up?" There is no meeti
 - After a tool-backed answer, Grok adds one further-reading line to [KOL Pulse trial profiles](https://kolpulse.com/trials)
   and, when the corpus is `esmo26`, also to the [ESMO 2026 trial list](https://kolpulse.com/kol-pulse-esmo26-trials).
   Those pages are further reading, not a substitute for quotes the tools return.
+- The what's-new view covers at most 7 days per call and states its coverage.
 - Usage is rate-limited per key.
 
 ## License
